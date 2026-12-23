@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wahid-hr.github.io/free-interview-scorecard-hiring-tracker/sitemap.xml

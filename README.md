@@ -90,6 +90,32 @@ It comes with sample data so you can see every formula and chart working, and th
 | Job description and email templates | No | Yes (DOCX and PDF) |
 | Works in Excel and Google Sheets | Yes | Yes |
 
+## More Startup HR Templates by Wahid Hossain
+
+Hiring is only the first half of the job. Once someone accepts an offer, the next challenge is a clear first 90 days, tidy employee records, leave balances and fair reviews. These two templates pick up where the hiring tracker stops.
+
+### [Free 30-60-90 Day Employee Onboarding Plan & Tracker (Excel & Google Sheets)](https://wahidhossainucchas.gumroad.com/l/free-30-60-90-onboarding-plan)
+
+Free ($0+). A standalone onboarding checklist and progress tracker for new hires.
+
+- Enter the employee name, role, manager and start date, and the Day 30 and Day 90 milestone dates calculate automatically.
+- 18 practical startup onboarding milestones across Day 1-30, Day 31-60 and Day 61-90.
+- Live totals for Completed, In Progress and Not Started tasks, with completion percentages for each phase.
+- A quick start guide tab for weekly 1:1 check-ins.
+
+### [First-HR-Hire Kit: Startup HR Tracker, Onboarding, Leave & Templates](https://wahidhossainucchas.gumroad.com/l/first-hr-hire-kit)
+
+$29 one-time. For founders, operations leads and first HR hires at teams of about 5 to 50 people who do not need a full HR system yet. It includes a 6-tab HR Operations Tracker for Excel and Google Sheets plus 5 editable HR document templates:
+
+- **Executive Dashboard:** active headcount, employees in probation, onboarding completion, pending reviews, leave days used and average review score, with a department breakdown and a chart.
+- **Employee Directory:** team roster with automatic 90-day probation end dates, work mode, status and annual leave allowances.
+- **30-60-90 Day Onboarding Tracker:** 21 onboarding milestones with live completion percentages.
+- **Leave & PTO Tracker:** annual, sick and personal leave with automatic business-day calculation and live leave balances.
+- **Performance Review Log:** 1 to 5 ratings across 4 editable weighted criteria, with automatic weighted scores.
+- **Startup HR Templates Pack (DOCX and PDF):** offer letter, 30-60-90 day onboarding plan, probation confirmation letter, quarterly review form, and a simple remote and hybrid leave policy.
+
+[Get the free onboarding plan](https://wahidhossainucchas.gumroad.com/l/free-30-60-90-onboarding-plan) | [See the First-HR-Hire Kit](https://wahidhossainucchas.gumroad.com/l/first-hr-hire-kit)
+
 ## FAQ
 
 ### Is the interview scorecard really free?
@@ -113,4 +139,4 @@ The templates are for your own hiring use. Please do not resell or redistribute 
 
 ---
 
-Keywords: free weighted interview scorecard excel google sheets, interview scorecard template, startup hiring tracker spreadsheet without ATS, applicant tracking spreadsheet, recruiting dashboard template.
+Keywords: free weighted interview scorecard excel google sheets, interview scorecard template, startup hiring tracker spreadsheet without ATS, applicant tracking spreadsheet, recruiting dashboard template, free 30-60-90 day onboarding plan excel template, startup first hr hire tracker.
