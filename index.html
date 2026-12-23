@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Weighted Interview Scorecard (Excel &amp; Google Sheets) + Startup Hiring Tracker</title>
+  <meta name="description" content="Download a free weighted interview scorecard for Excel and Google Sheets, and run a startup hiring tracker spreadsheet without an expensive ATS. Built by a recruiter with 5+ years of experience.">
+  <meta name="author" content="Wahid Hossain">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://wahid-hr.github.io/free-interview-scorecard-hiring-tracker/">
+  <meta property="og:url" content="https://wahid-hr.github.io/free-interview-scorecard-hiring-tracker/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free Weighted Interview Scorecard for Excel &amp; Google Sheets">
+  <meta property="og:description" content="Score every candidate on the same weighted criteria, then track your whole hiring pipeline in a simple spreadsheet. Free Mini Edition plus a $19 Pro kit.">
+  <meta property="og:image" content="assets/preview_scorecard.png">
+  <meta property="og:site_name" content="Wahid Hossain Hiring Templates">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Weighted Interview Scorecard for Excel &amp; Google Sheets">
+  <meta name="twitter:description" content="A free weighted interview scorecard and a startup hiring tracker spreadsheet that works without an ATS.">
+  <meta name="twitter:image" content="assets/preview_scorecard.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "#free-scorecard",
+        "name": "Free Weighted Interview Scorecard (Excel & Google Sheets) Mini Edition",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Microsoft Excel, Google Sheets",
+        "description": "A free weighted interview scorecard with six customizable competencies, a 1 to 5 rating rubric, automatic weighted scores and a mini candidate log.",
+        "image": "assets/preview_scorecard.png",
+        "url": "https://wahidhossainucchas.gumroad.com/l/free-interview-scorecard-template",
+        "author": { "@type": "Person", "name": "Wahid Hossain" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://wahidhossainucchas.gumroad.com/l/free-interview-scorecard-template",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "Product",
+        "@id": "#pro-kit",
+        "name": "Startup Hiring ATS Tracker Pro (Excel & Google Sheets) + Interview Scorecard",
+        "description": "A spreadsheet hiring tracker for startups and small businesses: KPI dashboard with charts, open roles tracker, candidate pipeline, weighted interview scorecard, offer tracking and hiring templates.",
+        "image": "assets/preview_dashboard.png",
+        "brand": { "@type": "Brand", "name": "Wahid Hossain" },
+        "url": "https://wahidhossainucchas.gumroad.com/l/startup-hiring-ats-tracker",
+        "offers": {
+          "@type": "Offer",
+          "price": "19",
+          "priceCurrency": "USD",
+          "url": "https://wahidhossainucchas.gumroad.com/l/startup-hiring-ats-tracker",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the interview scorecard really free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Mini Edition is free to download from Gumroad. It is pay what you want, so you can get it at $0." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work in Excel and Google Sheets?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Both files use standard formulas such as SUMIFS, COUNTIFS, AVERAGEIF, INDEX/MATCH and IFERROR, with no macros or scripts. To use Google Sheets, upload the .xlsx file to Google Drive and open it with Google Sheets." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I change the competencies and weights?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Edit the competency names and weight percentages for each role. The sheet checks that the weights add up to 100 percent and shows an error if they do not." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I track applicants without an ATS?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Startup Hiring ATS Tracker Pro is a spreadsheet that works as a lightweight applicant tracking system, with a candidate pipeline, open roles tracker, hiring dashboard and offer tracking." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the Pro kit a subscription?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. It is a one-time payment of $19 that you can use across unlimited roles and hiring cycles." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root { --navy: #1f3358; --blue: #2f5fa8; --light: #f3f6fb; --text: #22304a; --muted: #5b6780; --green: #1f7a4d; --border: #dbe2ee; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--text); line-height: 1.6; background: #fff; }
+    a { color: var(--blue); }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header.hero { background: var(--navy); color: #fff; padding: 56px 0 48px; }
+    header.hero h1 { font-size: 2.1rem; line-height: 1.25; margin: 0 0 14px; }
+    header.hero p.lead { font-size: 1.15rem; max-width: 760px; margin: 0 0 26px; color: #e3e9f5; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 13px 22px; border-radius: 8px; font-weight: 600; text-decoration: none; }
+    .btn-primary { background: #ffffff; color: var(--navy); }
+    .btn-secondary { background: transparent; color: #fff; border: 2px solid #fff; }
+    .btn-dark { background: var(--navy); color: #fff; }
+    .btn-outline { background: #fff; color: var(--navy); border: 2px solid var(--navy); }
+    section { padding: 48px 0; }
+    section.alt { background: var(--light); }
+    h2 { font-size: 1.6rem; margin: 0 0 16px; color: var(--navy); }
+    h3 { font-size: 1.15rem; margin: 22px 0 8px; color: var(--navy); }
+    img.preview { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 6px 20px rgba(31, 51, 88, 0.08); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--navy); color: #fff; }
+    .yes { color: var(--green); font-weight: 600; }
+    details { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; margin-bottom: 10px; }
+    summary { cursor: pointer; font-weight: 600; color: var(--navy); }
+    .final-cta { background: var(--navy); color: #fff; text-align: center; }
+    .final-cta h2 { color: #fff; }
+    .final-cta .cta-row { justify-content: center; }
+    footer { padding: 26px 0; color: var(--muted); font-size: 0.92rem; text-align: center; }
+    @media (max-width: 600px) { header.hero h1 { font-size: 1.65rem; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>Free Weighted Interview Scorecard for Excel and Google Sheets</h1>
+      <p class="lead">Score every candidate on the same weighted criteria, write down the evidence before the debrief, and keep your hiring fair and easy to explain. When you outgrow a single scorecard, a simple startup hiring tracker spreadsheet keeps every role and applicant in one place, without an expensive ATS.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wahidhossainucchas.gumroad.com/l/free-interview-scorecard-template" rel="noopener">Download the free scorecard</a>
+        <a class="btn btn-secondary" href="https://wahidhossainucchas.gumroad.com/l/startup-hiring-ats-tracker" rel="noopener">See the $19 Pro hiring kit</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h2>Why structured scoring beats gut feeling</h2>
+        <p>After five years in talent acquisition, I have seen the same problem in many teams. Interviews are friendly conversations, and the debrief becomes a contest of opinions. A weighted scorecard changes the conversation because everyone rates the same competencies, and the weights show what matters most for that role.</p>
+        <div class="grid">
+          <div class="card"><h3>Same criteria for everyone</h3><p>Each interviewer scores the same six competencies, so candidates are compared on evidence rather than memory.</p></div>
+          <div class="card"><h3>Weights that fit the role</h3><p>Give more weight to the skills that decide success in the job. The sheet checks that your weights add up to 100%.</p></div>
+          <div class="card"><h3>Automatic scores</h3><p>Enter 1 to 5 ratings and the weighted score, percentage and recommendation update on their own.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <h2>What is in the free Mini Edition</h2>
+        <p>The free file has two linked tabs. The <strong>Scorecard</strong> holds the competency weights, a 1 to 5 rating rubric and one row per interview, with the weighted score out of 5.00. The <strong>Mini Candidate Log</strong> lists your shortlisted candidates with source and stage, and pulls in each candidate's average weighted score automatically.</p>
+        <img class="preview" src="assets/preview_scorecard.png" width="2200" height="1700" loading="lazy" alt="Structured interview scorecard spreadsheet with competency weights, candidate ratings and a ranked candidate leaderboard">
+        <h3>Default competencies</h3>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Competency</th><th>Focus area</th><th>Default weight</th></tr></thead>
+            <tbody>
+              <tr><td>Role-Specific Skills</td><td>Technical and hands-on craft</td><td>30%</td></tr>
+              <tr><td>Problem Solving</td><td>Analytical rigor and clarity</td><td>20%</td></tr>
+              <tr><td>Communication</td><td>Clear speaking and listening</td><td>15%</td></tr>
+              <tr><td>Ownership and Execution</td><td>Accountability and speed</td><td>15%</td></tr>
+              <tr><td>Culture and Values Fit</td><td>Collaboration and humility</td><td>10%</td></tr>
+              <tr><td>Growth Potential</td><td>Coachability and upside</td><td>10%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:22px"><a class="btn btn-dark" href="https://wahidhossainucchas.gumroad.com/l/free-interview-scorecard-template" rel="noopener">Get the free scorecard</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Startup hiring tracker spreadsheet without an ATS</h2>
+        <p>A scorecard answers "who did best in the interview". Once you have several open roles, you also need to know where every applicant stands, which sources bring good candidates, and how long each role takes to fill. <strong>Startup Hiring ATS Tracker Pro</strong> puts all of that in one workbook for Excel and Google Sheets, for a one-time $19.</p>
+        <img class="preview" src="assets/preview_dashboard.png" width="2200" height="1700" loading="lazy" alt="Executive hiring dashboard with KPI cards, hiring funnel by stage, source effectiveness and open roles health summary">
+        <div class="grid" style="margin-top:22px">
+          <div class="card"><h3>Hiring KPI dashboard</h3><p>Open roles, candidates, active pipeline, offers, hires, offer acceptance rate and average time to hire, with two live charts.</p></div>
+          <div class="card"><h3>Pipeline and open roles</h3><p>Track 100+ applicants from application to hire, and see days open, applicants and hires for each role.</p></div>
+          <div class="card"><h3>Offers and templates</h3><p>Offer tracking with budget variance alerts, plus a job description, printable scorecard and five candidate email templates.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <h2>Free scorecard vs Pro kit</h2>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Feature</th><th>Free Mini Scorecard</th><th>Startup Hiring ATS Tracker Pro</th></tr></thead>
+            <tbody>
+              <tr><td>Price</td><td>Free ($0+)</td><td>$19 one-time</td></tr>
+              <tr><td>Weighted interview scorecard</td><td class="yes">Yes</td><td class="yes">Yes, with ranked leaderboard</td></tr>
+              <tr><td>Candidate log</td><td>Mini log</td><td>Full pipeline for 100+ applicants</td></tr>
+              <tr><td>Open roles tracker</td><td>No</td><td class="yes">Yes</td></tr>
+              <tr><td>Hiring KPI dashboard and charts</td><td>No</td><td class="yes">Yes</td></tr>
+              <tr><td>Offers and budget variance</td><td>No</td><td class="yes">Yes</td></tr>
+              <tr><td>Job description and email templates</td><td>No</td><td class="yes">Yes (DOCX and PDF)</td></tr>
+              <tr><td>Excel and Google Sheets</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="cta-row" style="margin-top:22px">
+          <a class="btn btn-outline" href="https://wahidhossainucchas.gumroad.com/l/free-interview-scorecard-template" rel="noopener">Download free Mini Edition</a>
+          <a class="btn btn-dark" href="https://wahidhossainucchas.gumroad.com/l/startup-hiring-ats-tracker" rel="noopener">Get Startup Hiring ATS Tracker Pro</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2>Frequently asked questions</h2>
+        <details open><summary>Is the interview scorecard really free?</summary><p>Yes. The Mini Edition is free to download from Gumroad. It is pay what you want, so you can get it at $0.</p></details>
+        <details><summary>Does it work in Excel and Google Sheets?</summary><p>Yes. Both files use standard formulas such as SUMIFS, COUNTIFS, AVERAGEIF, INDEX/MATCH and IFERROR, with no macros or scripts. To use Google Sheets, upload the .xlsx file to Google Drive and open it with Google Sheets.</p></details>
+        <details><summary>Can I change the competencies and weights?</summary><p>Yes. Edit the competency names and weight percentages for each role. The sheet checks that the weights add up to 100% and shows an error if they do not.</p></details>
+        <details><summary>Can I track applicants without an ATS?</summary><p>Yes. Startup Hiring ATS Tracker Pro is a spreadsheet that works as a lightweight applicant tracking system, with a candidate pipeline, open roles tracker, hiring dashboard and offer tracking.</p></details>
+        <details><summary>Is the Pro kit a subscription?</summary><p>No. It is a one-time payment of $19 that you can use across unlimited roles and hiring cycles.</p></details>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="wrap">
+        <h2>Start with the free scorecard today</h2>
+        <p>Use it for your next interview, and upgrade to the full hiring tracker when you need to manage more roles and applicants.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://wahidhossainucchas.gumroad.com/l/free-interview-scorecard-template" rel="noopener">Download the free scorecard</a>
+          <a class="btn btn-secondary" href="https://wahidhossainucchas.gumroad.com/l/startup-hiring-ats-tracker" rel="noopener">See the $19 Pro hiring kit</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Created by Wahid Hossain, Senior Talent Acquisition Specialist. <a href="https://wahidhossainucchas.gumroad.com/" rel="noopener">Visit the store</a></p>
+    </div>
+  </footer>
+</body>
+</html>
